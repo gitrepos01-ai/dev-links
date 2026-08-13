@@ -1,0 +1,11 @@
+{
+  "name": ".",
+  "version": "0.1.0",
+  "description": "A Linktree-style portfolio page for developers.",
+  "scripts": {
+    "dev": "echo \"dev server not yet configured\"",
+    "build": "echo \"build not yet configured\"",
+    "test": "echo \"no tests yet\""
+  },
+  "license": "MIT"
+}
